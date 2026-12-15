@@ -1,2 +1,18 @@
-# tomasmvazquez.github.io
-Página personal de Tomás M. Vazquez, desarrollador Android
+# Página personal de Tomás M. Vazquez
+
+Web estática, sin dependencias ni compilación.
+
+- `index.html`: versión en español.
+- `en/index.html`: versión en inglés.
+- `assets/styles.css`: estilos y colores de los temas claro y oscuro.
+- `assets/theme.js`: selector de tema.
+
+Cada texto está en las dos versiones: al cambiar uno, actualiza también el otro.
+
+## Verla en local
+
+Abre `index.html` en el navegador.
+
+## Créditos
+
+Tipografía [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque), con licencia SIL Open Font License (`assets/bricolage-grotesque-OFL.txt`).
