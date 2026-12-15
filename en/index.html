@@ -30,7 +30,11 @@
     </nav>
     <div class="switches">
       <a class="switch" href="../index.html" hreflang="es" lang="es">Español</a>
-      <button class="switch" id="theme" type="button" data-dark="Dark theme" data-light="Light theme" hidden></button>
+      <button class="theme" id="theme" type="button" role="switch" aria-checked="false" aria-label="Dark theme" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+        <span class="track"><span class="thumb"></span></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.6A8.3 8.3 0 1 1 10 3.6a6.8 6.8 0 0 0 9.5 11Z"/><path d="M17.5 3.5v4M15.5 5.5h4"/></svg>
+      </button>
     </div>
   </header>
 

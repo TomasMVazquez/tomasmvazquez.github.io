@@ -9,15 +9,15 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     var button = document.getElementById('theme');
-    function label() {
-      button.textContent = root.dataset.theme === 'dark' ? button.dataset.light : button.dataset.dark;
+    function sync() {
+      button.setAttribute('aria-checked', String(root.dataset.theme === 'dark'));
     }
     button.hidden = false;
-    label();
+    sync();
     button.addEventListener('click', function () {
       root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
       try { localStorage.setItem('theme', root.dataset.theme); } catch (e) { /* sin almacenamiento */ }
-      label();
+      sync();
     });
   });
 })();
