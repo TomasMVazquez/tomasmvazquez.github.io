@@ -9,6 +9,8 @@ Web estática, sin dependencias ni compilación.
 
 Cada texto está en las dos versiones: al cambiar uno, actualiza también el otro.
 
+Si cambias `styles.css` o `theme.js`, sube también el número de `?v=` en los dos `index.html`. Así los navegadores no mezclan la página nueva con archivos antiguos guardados.
+
 ## Verla en local
 
 Abre `index.html` en el navegador.
