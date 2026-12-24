@@ -86,6 +86,7 @@ h1 { font-size: clamp(52px, 11.2vw, 148px); line-height: .9; font-weight: 700; l
 .bar { height: 28px; border-radius: 6px; }
 .bar-business { width: 59%; background: var(--business); }
 .bar-dev { width: 49%; margin-left: 51%; background: var(--dev); }
+.hero-link { display: flex; justify-content: flex-end; margin-top: 40px; }
 .bar-ai { width: 6%; margin-left: 94%; background: var(--ai); }
 
 /* Secciones */
@@ -111,7 +112,7 @@ h3 { font-size: 32px; line-height: 1.1; letter-spacing: -.01em; }
 .shots { display: flex; align-items: flex-start; justify-content: center; gap: 16px; }
 .shots img { display: block; width: 47%; max-width: 225px; height: auto; border-radius: 20px; }
 .shots img + img { margin-top: 40px; }
-.projects { display: flex; flex-wrap: wrap; gap: 48px 64px; margin: 56px 0; }
+.projects { display: flex; flex-wrap: wrap; gap: 48px 64px; margin-top: 56px; }
 .projects article { flex: 1 1 300px; min-width: 0; }
 .projects p { margin-top: 14px; }
 .projects .status { margin-top: 6px; font-weight: 600; }
