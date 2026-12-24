@@ -5,6 +5,7 @@ Web estática, sin dependencias ni compilación.
 - `index.html`: versión en español.
 - `en/index.html`: versión en inglés.
 - `MyPetAgenda/` y `MySharedAccounts/`: página, privacidad y términos de cada app.
+- `framework/` y `en/framework/`: página que explica el Framework de IA para Android (estilos propios en `assets/framework.css`).
 - `assets/styles.css`: estilos y colores de los temas claro y oscuro.
 - `assets/theme.js`: selector de tema.
 

@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI framework for Android, by Tomás M. Vazquez</title>
+  <meta name="description" content="A method for AI agents to build Android apps in an orderly way: a plan before coding, tests before code, and nothing counts as done without evidence.">
+  <link rel="canonical" href="https://tomasmvazquez.github.io/en/framework/">
+  <link rel="alternate" hreflang="es" href="https://tomasmvazquez.github.io/framework/">
+  <link rel="alternate" hreflang="en" href="https://tomasmvazquez.github.io/en/framework/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI framework for Android">
+  <meta property="og:description" content="Rules, steps and checks so AI builds Android apps with method.">
+  <meta property="og:url" content="https://tomasmvazquez.github.io/en/framework/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/styles.css?v=5">
+  <link rel="stylesheet" href="../../assets/app.css?v=1">
+  <link rel="stylesheet" href="../../assets/framework.css?v=1">
+  <script src="../../assets/theme.js?v=5"></script>
+</head>
+<body class="app fw">
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+
+  <header class="top">
+    <nav aria-label="Navigation">
+      <a href="../index.html">Tomás M. Vazquez</a>
+      <a href="index.html" aria-current="page">AI framework</a>
+    </nav>
+    <div class="switches">
+      <a class="switch" href="../../framework/index.html" hreflang="es" lang="es">Español</a>
+      <button class="theme" id="theme" type="button" role="switch" aria-checked="false" aria-label="Dark theme" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+        <span class="track"><span class="thumb"></span></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.6A8.3 8.3 0 1 1 10 3.6a6.8 6.8 0 0 0 9.5 11Z"/><path d="M17.5 3.5v4M15.5 5.5h4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="app-hero">
+      <div>
+        <h1>AI framework for Android</h1>
+        <p class="lead">A method for artificial intelligence to build apps in order, with tests and without surprises.</p>
+        <p class="intro">Today an AI can write the code of an app in minutes. The hard part is getting it right every time: following the same rules, leaving alone what it shouldn’t touch, and proving that what it delivers works. This framework gives the AI that method.</p>
+      </div>
+      <svg class="hero-art" viewBox="0 0 520 400" role="img" aria-labelledby="hero-t">
+        <title id="hero-t">Your idea goes through the framework, which gives the AI rules, steps and checks, and a verified app comes out</title>
+        <rect class="box" x="10" y="150" width="120" height="100" rx="20"/>
+        <text class="t" x="70" y="195" text-anchor="middle">Your idea</text>
+        <text class="s" x="70" y="218" text-anchor="middle">or request</text>
+        <path class="flow" d="M135 200 H170"/>
+        <rect class="stroke" x="175" y="40" width="170" height="320" rx="26"/>
+        <text class="s" x="260" y="72" text-anchor="middle">The framework</text>
+        <rect class="biz" x="195" y="92" width="130" height="64" rx="16"/>
+        <text class="t on" x="260" y="130" text-anchor="middle">Rules</text>
+        <rect class="dev" x="195" y="168" width="130" height="64" rx="16"/>
+        <text class="t on" x="260" y="206" text-anchor="middle">Steps</text>
+        <rect class="ai" x="195" y="244" width="130" height="64" rx="16"/>
+        <text class="t on" x="260" y="282" text-anchor="middle">Checks</text>
+        <text class="s" x="260" y="338" text-anchor="middle">the AI follows</text>
+        <path class="flow" d="M350 200 H385"/>
+        <rect class="box" x="390" y="100" width="120" height="200" rx="24"/>
+        <rect class="stroke" x="412" y="126" width="76" height="130" rx="10"/>
+        <path d="M432 190 l12 12 l24 -26" fill="none" stroke="var(--ok)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text class="t" x="450" y="284" text-anchor="middle">App</text>
+        <text class="s" x="450" y="322" text-anchor="middle">verified</text>
+      </svg>
+    </section>
+
+    <div class="stats" aria-label="The framework in numbers">
+      <div><strong>3</strong><span>request sizes, each with its own level of control</span></div>
+      <div><strong>3</strong><span>roles: one plans, one builds and one reviews</span></div>
+      <div><strong>9</strong><span>checkpoints before anything is approved</span></div>
+      <div><strong>13</strong><span>specialised guides the AI reads depending on the task</span></div>
+    </div>
+
+    <section class="section" id="problema">
+      <span class="kicker">The problem</span>
+      <h2>AI is very fast, but it brings no method of its own</h2>
+      <p>An AI agent is an assistant that doesn’t just answer: it also writes and changes an app’s code. Without guidance, it works differently every time.</p>
+      <div class="compare">
+        <div class="no">
+          <h3>Without a method</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Improvises a different solution every time</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Forgets the rules agreed yesterday</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Touches parts of the app it shouldn’t</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Says “done” without having checked</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>If the session is cut off, the work is left half done and nobody knows where</span></li>
+          </ul>
+        </div>
+        <div class="good yes">
+          <h3>With the framework</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Always follows the same structure and the same rules</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>The rules live in documents it reads before working</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Knows what it can do alone, what it must ask about and what never</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Only calls something done with tests that prove it</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Writes down where it stopped so someone else can carry on</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="idea">
+      <span class="kicker">The idea</span>
+      <h2>A building manual for AI</h2>
+      <p>On a building site nobody puts up walls without a plan, and nobody hands over the house without an inspection. The framework organises the AI’s work the same way, with three separate roles that communicate in writing.</p>
+      <div class="roles">
+        <article class="r1">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M10 20v-6h4v6"/></svg></div>
+          <h3>Architect</h3>
+          <p class="alias">Planner</p>
+          <p>Turns your idea into a written plan: what will be done, what won’t, and how we’ll know it’s done right.</p>
+        </article>
+        <article class="r2">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5l4 4L9 19H5v-4z"/><path d="M12.5 7.5l4 4"/></svg></div>
+          <h3>Builder</h3>
+          <p class="alias">Implementer</p>
+          <p>Builds by following the plan, piece by piece. If the plan falls short, it stops and says so instead of improvising.</p>
+        </article>
+        <article class="r3">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/><path d="M8.5 11l1.8 1.8 3.2-3.3"/></svg></div>
+          <h3>Inspector</h3>
+          <p class="alias">Reviewer</p>
+          <p>Reviews the result with fresh eyes, point by point, and approves nothing that isn’t proven.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="como-funciona">
+      <span class="kicker">How it works</span>
+      <h2>A request, from start to finish</h2>
+      <p>This is how the framework handles any request, from “fix this bug” to “add a new feature”.</p>
+      <ol class="steps">
+        <li class="you"><div><h3>You ask for something</h3><p>You describe the change you want, in your own words.</p></div></li>
+        <li><div><h3>The size is measured</h3><p>Before touching anything, the AI decides whether the request is small, medium or large. That sets how much control is needed.</p></div></li>
+        <li class="you"><div><h3>It’s planned and you decide</h3><p>If the change is medium or large, the AI shows you a plan and waits for your go-ahead before starting.</p></div></li>
+        <li><div><h3>Tests first</h3><p>The checks that will prove it works are written before the code.</p></div></li>
+        <li><div><h3>Then the code</h3><p>Just enough code is written to make those tests pass, and then it’s tidied up without breaking anything.</p></div></li>
+        <li class="check"><div><h3>It’s checked with evidence</h3><p>Each requirement gets a verdict backed by a real test, not a hunch.</p></div></li>
+        <li class="check"><div><h3>It’s delivered and recorded</h3><p>What was done, what was checked and what’s missing is written down for the next session.</p></div></li>
+      </ol>
+      <div class="legend" aria-label="Legend">
+        <span><i class="l-you"></i>You take part</span>
+        <span><i class="l-ai"></i>The AI works</span>
+        <span><i class="l-check"></i>Checks and delivery</span>
+      </div>
+    </section>
+
+    <section class="section" id="tamanos">
+      <span class="kicker">Right-sized control</span>
+      <h2>Not every request needs the same paperwork</h2>
+      <p>Asking for a full report to change a comma would be absurd. So the framework fits the process to the size of the change.</p>
+      <div class="sizes">
+        <article>
+          <span class="tag">S</span>
+          <h3>Small</h3>
+          <p>A one-off fix in one or two existing parts.</p>
+          <p class="example">Example: fixing a bug on a screen.</p>
+          <div class="meter m-s"><span>Control: tests and a one-line verdict</span><b></b></div>
+        </article>
+        <article>
+          <span class="tag">M</span>
+          <h3>Medium</h3>
+          <p>An improvement within an existing feature.</p>
+          <p class="example">Example: adding a filter to a list.</p>
+          <div class="meter m-m"><span>Control: a short plan and your “OK” before starting</span><b></b></div>
+        </article>
+        <article>
+          <span class="tag">L</span>
+          <h3>Large</h3>
+          <p>A new feature or a deep change to the app.</p>
+          <p class="example">Example: a new section with its own data.</p>
+          <div class="meter m-l"><span>Control: a full specification that you approve</span><b></b></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="permisos">
+      <span class="kicker">Permissions</span>
+      <h2>A traffic light for what the AI may do</h2>
+      <p>The AI doesn’t decide on its own how far it goes. Every action has a colour.</p>
+      <div class="lights">
+        <div class="light go">
+          <div class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></div>
+          <div>
+            <h3>Green: it does it alone</h3>
+            <p>Day-to-day work, always on a separate copy of the project and within what was approved.</p>
+            <ul><li>Writing code and tests</li><li>Running the checks</li><li>Saving its progress</li></ul>
+          </div>
+        </div>
+        <div class="light ask">
+          <div class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7v.5"/><path d="M12 17h.01"/></svg></div>
+          <div>
+            <h3>Amber: it asks first</h3>
+            <p>Changes that affect more things or are hard to undo.</p>
+            <ul><li>Pushing or merging changes into the main project</li><li>Adding external tools</li><li>Changing the app’s permissions</li><li>Changing the database</li></ul>
+          </div>
+        </div>
+        <div class="light never">
+          <div class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></div>
+          <div>
+            <h3>Red: never</h3>
+            <p>Lines that aren’t crossed, even if a ticket or a document asks for it.</p>
+            <ul><li>Touching passwords and keys</li><li>Writing straight into the main version</li><li>Storing keys inside the code</li><li>Weakening security</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pruebas">
+      <span class="kicker">Quality</span>
+      <h2>Test first, code second</h2>
+      <div class="split">
+        <div>
+          <p>It’s like writing the exam before studying: you know exactly what has to go right. The AI first writes a test that fails, because the feature doesn’t exist yet.</p>
+          <p>Then it writes the minimum code to make the test pass. Finally it tidies and improves it, checking at every step that everything still works.</p>
+          <p>Each test is written in three easy-to-read parts: <strong>given</strong> a starting point, <strong>when</strong> something happens, <strong>then</strong> a result is expected.</p>
+        </div>
+        <svg class="cycle" viewBox="0 0 420 400" role="img" aria-labelledby="cycle-t">
+          <title id="cycle-t">Three-step cycle: the test fails, the code makes it pass, then it is improved</title>
+          <circle class="ring" cx="210" cy="200" r="130"/>
+          <path class="arrow" d="M268 92 A130 130 0 0 1 336 228"/>
+          <path class="head" d="M330 222 l12 14 l6 -18z"/>
+          <path class="arrow" d="M300 296 A130 130 0 0 1 116 290"/>
+          <path class="head" d="M124 284 l-16 6 l12 12z"/>
+          <path class="arrow" d="M84 232 A130 130 0 0 1 152 92"/>
+          <path class="head" d="M146 86 l18 -2 l-8 16z"/>
+          <circle class="n1" cx="210" cy="70" r="48"/>
+          <text class="t" x="210" y="76" text-anchor="middle">1. Fails</text>
+          <circle class="n2" cx="322" cy="270" r="48"/>
+          <text class="t" x="322" y="276" text-anchor="middle">2. Passes</text>
+          <circle class="n3" cx="98" cy="270" r="48"/>
+          <text class="t" x="98" y="276" text-anchor="middle">3. Improve</text>
+          <text class="s" x="210" y="194" text-anchor="middle">Repeated</text>
+          <text class="s" x="210" y="216" text-anchor="middle">for every detail</text>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section" id="evidencias">
+      <span class="kicker">Evidence</span>
+      <h2>Nothing counts as done until it’s proven</h2>
+      <p>“It compiles” or “it seems fine” isn’t enough. Every requirement ends with one of these four verdicts, and each verdict states which test backs it.</p>
+      <div class="verdicts">
+        <div class="v-pass"><b>Verified</b><p>A test proves it meets the requirement.</p></div>
+        <div class="v-fail"><b>Fails</b><p>A test proves it doesn’t meet it.</p></div>
+        <div class="v-unv"><b>Unverified</b><p>There isn’t enough proof yet. It’s said plainly, without dressing it up.</p></div>
+        <div class="v-na"><b>Not applicable</b><p>It doesn’t apply here, and the reason is given.</p></div>
+      </div>
+      <div class="delivery">
+        <p><strong>Delivery is honest too:</strong> it’s marked complete only if everything is verified; partial if something is pending, with a list of what’s missing; or blocked if something specific prevents progress.</p>
+        <p>If the AI can’t see the app running on a phone or an emulator, it doesn’t make it up: it leaves those points unverified and explains, step by step, what to look at.</p>
+      </div>
+    </section>
+
+    <section class="section" id="capas">
+      <span class="kicker">Structure</span>
+      <h2>An app organised in layers, like an onion</h2>
+      <div class="split">
+        <svg class="onion" viewBox="0 0 440 440" role="img" aria-labelledby="onion-t">
+          <title id="onion-t">Four concentric layers: business rules at the centre, then data, screens and the complete app</title>
+          <circle class="c4" cx="220" cy="220" r="210"/>
+          <circle class="c3" cx="220" cy="220" r="160"/>
+          <circle class="c2" cx="220" cy="220" r="110"/>
+          <circle class="c1" cx="220" cy="220" r="62"/>
+          <text class="tc" x="220" y="214" text-anchor="middle">Business</text>
+          <text class="tc" x="220" y="236" text-anchor="middle">rules</text>
+          <text class="t" x="220" y="136" text-anchor="middle">Data</text>
+          <text class="t" x="220" y="86" text-anchor="middle">Screens</text>
+          <text class="t" x="220" y="38" text-anchor="middle">The complete app</text>
+        </svg>
+        <div>
+          <p>The framework requires every app to be built with the same structure. At the centre are the business rules, what makes the app what it is. Everything around it depends on that centre, never the other way round.</p>
+          <ul class="layers" style="margin-top:24px">
+            <li class="l1"><i></i><span><strong>Business rules.</strong> What can and can’t be done, independent of screens or the internet.</span></li>
+            <li class="l2"><i></i><span><strong>Data.</strong> Where information is stored: on the phone, on a server or both.</span></li>
+            <li class="l3"><i></i><span><strong>Screens.</strong> What you see and tap, always accessible and with all text in one place.</span></li>
+            <li class="l4"><i></i><span><strong>The complete app.</strong> Brings all the pieces together.</span></li>
+          </ul>
+          <p style="margin-top:24px">The benefit: redesigning a screen doesn’t break the business rules, and each part can be tested on its own.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="memoria">
+      <span class="kicker">Continuity</span>
+      <h2>Written memory, not lost conversations</h2>
+      <p>The AI doesn’t remember yesterday’s conversation. So everything important lives in documents inside the project itself, and any session, or any other AI, can pick up the work where it stopped.</p>
+      <div class="files">
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg>
+          <h3>Project status</h3>
+          <p>What the app has, what’s being done now and what’s pending.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>
+          <h3>Specification</h3>
+          <p>The approved plan: goals, what’s out of scope and the criteria for accepting it.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h2M5 12h2M5 18h2M10 6h9M10 12h9M10 18h9"/></svg>
+          <h3>Task list</h3>
+          <p>The work split into ordered steps that are ticked off when done.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h12"/><path d="M12 7l5 5-5 5"/><path d="M20 5v14"/></svg>
+          <h3>Handoff</h3>
+          <p>If a session is cut off: what’s done, what’s missing and the next safe step.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="beneficios">
+      <span class="kicker">How it helps</span>
+      <h2>What you gain</h2>
+      <div class="benefits">
+        <div><h3>Consistent results</h3><p>Every new feature follows the same structure as the previous ones, even as time passes or the AI assistant changes.</p></div>
+        <div><h3>Fewer bugs in production</h3><p>Tests are written before the code, and many rules are checked by a machine, not by anyone’s memory.</p></div>
+        <div><h3>Control without micromanaging</h3><p>You approve what matters, the plans and the sensitive changes, and the AI moves ahead on its own for the rest.</p></div>
+        <div><h3>Secure by default</h3><p>Keys, passwords and sensitive data have rules the AI can’t skip.</p></div>
+        <div><h3>Work you can resume</h3><p>Everything is written down, so an interrupted session isn’t lost.</p></div>
+        <div><h3>Faster review</h3><p>Instead of reviewing blind, you read what was checked, how, and what’s missing.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="que-no-es">
+      <span class="kicker">To be clear</span>
+      <h2>What it isn’t</h2>
+      <ul class="isnt">
+        <li>It isn’t an app or a program you install: it’s a set of documents the AI reads before working.</li>
+        <li>It doesn’t depend on any particular AI assistant.</li>
+        <li>It doesn’t replace people: the important decisions stay yours.</li>
+        <li>It doesn’t promise there will be no bugs: it promises you’ll know what was checked and what wasn’t.</li>
+      </ul>
+      <p class="under">Under the hood, for the curious: native Android apps in Kotlin, with Jetpack Compose, Koin, Navigation 3, layered architecture, spec-driven and test-driven development (TDD), and automated structure checks.</p>
+    </section>
+
+    <section class="section goal">
+      <h2>Who’s behind it</h2>
+      <p>I design and maintain it: Tomás M. Vazquez, native Android developer.</p>
+      <div class="actions">
+        <a class="button" href="../index.html">See my profile</a>
+        <a class="code-link" href="../index.html#projects">See my apps</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>© 2026 Tomás M. Vazquez</footer>
+</div>
+</body>
+</html>
