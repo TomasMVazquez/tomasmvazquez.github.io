@@ -1,15 +1,4 @@
-/* Página del framework (framework/ y en/framework/). Usa los tokens de styles.css y app.css.
-   --ok, --warn y --stop son colores de estado (semáforo y veredictos): pendientes de aprobar en el design system. */
-:root {
-  --ok: #1F7A5A;
-  --warn: #9A6700;
-  --stop: #B42318;
-}
-:root[data-theme="dark"] {
-  --ok: #5FC79B;
-  --warn: #F2C14E;
-  --stop: #FF8A80;
-}
+/* Página del framework (framework/ y en/framework/). Usa los tokens de styles.css y app.css. */
 
 .fw .section > h2 + p,
 .fw .section > h2 + .sub { margin-top: 20px; max-width: 40em; font-size: 20px; color: var(--soft); }

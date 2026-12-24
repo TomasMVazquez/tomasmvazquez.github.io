@@ -16,6 +16,9 @@
   --dev: #5237C9;
   --ai: #B04A0C;
   --on-dev: #FFFFFF;
+  --ok: #0F766E;
+  --warn: #9A6700;
+  --stop: #B42318;
   --track: #BCC7DC;
   --track-shade: rgba(20, 33, 61, .35);
   --track-edge: #FFFFFF;
@@ -34,6 +37,9 @@
   --dev: #B0A1FF;
   --ai: #FFA566;
   --on-dev: #101A33;
+  --ok: #2DD4BF;
+  --warn: #F2C14E;
+  --stop: #FF8A80;
   --track: #0A1124;
   --track-shade: rgba(0, 0, 0, .55);
   --track-edge: #33415F;
